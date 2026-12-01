@@ -272,6 +272,7 @@
 | [0836-rectangle-overlap](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0877-stone-game) |
 | [0899-orderly-queue](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0899-orderly-queue) |
+| [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1406-stone-game-iii) |
@@ -312,6 +313,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2523-closest-prime-numbers-in-range](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2523-closest-prime-numbers-in-range) |
@@ -397,6 +399,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0300-longest-increasing-subsequence](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0300-longest-increasing-subsequence) |
+| [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1300-sum-of-mutated-array-closest-to-target](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -693,4 +696,24 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1352-product-of-the-last-k-numbers) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
