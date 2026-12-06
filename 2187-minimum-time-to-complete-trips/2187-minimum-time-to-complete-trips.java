@@ -1,10 +1,10 @@
 class Solution {
     public long minimumTime(int[] time, int totalTrips) {
-        int max = 0;
+        int min = Integer.MAX_VALUE;
         for(int t : time) {
-            max = Math.max(max,t);
+            min = Math.min(min,t);
         }
-        long high = 1L*max*totalTrips;
+        long high = 1L*min*totalTrips;
         long low = 0;
         long res = high;
         while(low <= high) {
