@@ -163,6 +163,7 @@
 | [2029-stone-game-ix](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2029-stone-game-ix) |
 | [2059-minimum-operations-to-convert-number](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2059-minimum-operations-to-convert-number) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2187-minimum-time-to-complete-trips](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2187-minimum-time-to-complete-trips) |
 | [2233-maximum-product-after-k-increments](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2233-maximum-product-after-k-increments) |
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 | [2295-replace-elements-in-an-array](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
@@ -409,6 +410,7 @@
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2187-minimum-time-to-complete-trips](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2187-minimum-time-to-complete-trips) |
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/3350-adjacent-increasing-subarrays-detection-ii) |
 ## Breadth-First Search
 |  |
