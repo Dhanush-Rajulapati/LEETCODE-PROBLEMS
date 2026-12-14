@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0076-minimum-window-substring) |
+| [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0264-ugly-number-ii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0424-longest-repeating-character-replacement) |
@@ -52,6 +53,7 @@
 | [0022-generate-parentheses](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0076-minimum-window-substring) |
+| [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0402-remove-k-digits](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -119,6 +121,7 @@
 | [0078-subsets](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0078-subsets) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0134-gas-station](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0134-gas-station) |
+| [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0189-rotate-array](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0198-house-robber) |
 | [0260-single-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0260-single-number-iii) |
@@ -214,6 +217,7 @@
 | [0042-trapping-rain-water](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0055-jump-game) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0279-perfect-squares) |
@@ -661,6 +665,7 @@
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0692-top-k-frequent-words](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0692-top-k-frequent-words) |
 ## Geometry
 |  |
@@ -730,4 +735,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
