@@ -164,6 +164,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2012-sum-of-beauty-in-the-array](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2012-sum-of-beauty-in-the-array) |
 | [2029-stone-game-ix](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2029-stone-game-ix) |
 | [2059-minimum-operations-to-convert-number](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2059-minimum-operations-to-convert-number) |
@@ -256,6 +257,7 @@
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2685-count-the-number-of-complete-components](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2685-count-the-number-of-complete-components) |
@@ -431,6 +433,7 @@
 | [0547-number-of-provinces](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0743-network-delay-time) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 | [2059-minimum-operations-to-convert-number](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2059-minimum-operations-to-convert-number) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2685-count-the-number-of-complete-components](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2685-count-the-number-of-complete-components) |
@@ -498,6 +501,7 @@
 | ------- |
 | [0835-image-overlap](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1260-shift-2d-grid) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1992-find-all-groups-of-farmland) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
