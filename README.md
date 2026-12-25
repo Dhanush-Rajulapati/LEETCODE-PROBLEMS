@@ -53,6 +53,7 @@
 | [0020-valid-parentheses](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0032-longest-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0043-multiply-strings) |
 | [0076-minimum-window-substring](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
 | [0402-remove-k-digits](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0402-remove-k-digits) |
@@ -282,6 +283,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0002-add-two-numbers) |
+| [0043-multiply-strings](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0189-rotate-array) |
 | [0264-ugly-number-ii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0279-perfect-squares) |
@@ -369,6 +371,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0043-multiply-strings) |
 | [1260-shift-2d-grid](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1260-shift-2d-grid) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/2075-decode-the-slanted-ciphertext) |
