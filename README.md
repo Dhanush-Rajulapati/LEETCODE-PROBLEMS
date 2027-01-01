@@ -431,6 +431,7 @@
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0278-first-bad-version](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1201-ugly-number-iii) |
 | [1300-sum-of-mutated-array-closest-to-target](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/1300-sum-of-mutated-array-closest-to-target) |
@@ -768,4 +769,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0139-word-break) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Dhanush-Rajulapati/LEETCODE-PROBLEMS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
